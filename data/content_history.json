@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-04T01:56:13.659855+00:00",
+  "updated_at_utc": "2026-12-05T08:58:26.257616+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -2604,6 +2604,57 @@
       "output_file": "ObetyPl_20261204_015144_Misty_Green_Mountains_At_Sunrise.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-04T01:56:13.659828+00:00"
+    },
+    {
+      "content_id": "obetypl-6e1683bbada3",
+      "created_at_utc": "2026-12-05T08:53:18.603239+00:00",
+      "date": "2026-12-05",
+      "concept": "Misty alpine lake at dawn",
+      "title": "Dawn Mist Lake",
+      "main_theme": "Serene",
+      "scene_descriptions": [
+        "Soft mist lifts from lake surface, revealing faint silhouettes",
+        "Wide shot of alpine lake bordered by snow‑capped peaks",
+        "Close‑up of gentle ripples disturbed by a feather",
+        "Low fog drifting over reeds at the shore",
+        "Sunlight pierces mist, creating golden shafts",
+        "A lone bird glides over the misty water",
+        "Dew drops on pine needles glimmering in early light",
+        "Sunrise reflected perfectly on the calm lake",
+        "Slow pan following the lake's edge into the distance",
+        "Ancient rocks sit still, covered in moss",
+        "Soft dawn light bathes the misty scene",
+        "Final image of snow‑capped peaks silhouetted against sky"
+      ],
+      "search_terms": [
+        "misty lake dawn",
+        "alpine lake sunrise wide",
+        "lake ripple close up",
+        "fog over reeds video",
+        "sunlight through mist video",
+        "bird over lake video",
+        "pine needles dew video",
+        "sunrise lake reflection video",
+        "pan across lake video",
+        "rock moss close up video",
+        "dawn light over lake video",
+        "mountain silhouette sunrise video"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Experience the hush of a misty alpine lake at dawn. Gentle ripples, soft light, and the promise of a new day unfold in quiet serenity.",
+      "hashtags": [
+        "#ObetyPl",
+        "#Nature",
+        "#Calm",
+        "#MistyLake"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261205_085318_Dawn_Mist_Lake.mp4",
+      "selection_reason": "Unique misty alpine setting, no overlap with recent content",
+      "recorded_at_utc": "2026-12-05T08:58:26.257596+00:00"
     }
   ]
 }
