@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-06T08:42:52.332589+00:00",
+  "updated_at_utc": "2026-12-07T09:41:46.425256+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -2707,6 +2707,57 @@
       "output_file": "ObetyPl_20261206_083835_Lake_Reflecting_Distant_Mountains.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-06T08:42:52.332561+00:00"
+    },
+    {
+      "content_id": "obetypl-786d5ad180d9",
+      "created_at_utc": "2026-12-07T09:36:02.783927+00:00",
+      "date": "2026-12-07",
+      "concept": "Misty Mountain Serenity",
+      "title": "Misty Mountain Lake",
+      "main_theme": "Tranquil",
+      "scene_descriptions": [
+        "Dawn mist rises over a calm lake.",
+        "Wide shot of the valley surrounding the lake.",
+        "Close‑up of pebbles along the shoreline.",
+        "Sunbeams filter through forest trees.",
+        "Birds glide over the lake.",
+        "Gentle ripples across the lake surface.",
+        "Vibrant green banks with ferns.",
+        "The lake reflects the surrounding peaks.",
+        "Sunrise paints the sky above the lake.",
+        "Soft light glints on the water.",
+        "The valley settles into quiet.",
+        "A sweeping horizon over the misty lake."
+      ],
+      "search_terms": [
+        "mist over lake dawn",
+        "valley panoramic lake",
+        "lake shore pebbles",
+        "sun rays through trees",
+        "birds flying over lake",
+        "water ripples",
+        "lush green lake banks",
+        "lake mirror reflection",
+        "sunrise over lake",
+        "soft light reflections lake",
+        "quiet dawn nature",
+        "horizon view lake"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Experience the hush of a misty mountain lake at dawn, where every ripple and ray of light invites quiet reflection.",
+      "hashtags": [
+        "#Nature",
+        "#Calm",
+        "#Mindfulness",
+        "#ObetyPl"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261207_093602_Misty_Mountain_Lake.mp4",
+      "selection_reason": "Highlights mist and sunrise, offering a soothing, immersive experience.",
+      "recorded_at_utc": "2026-12-07T09:41:46.425229+00:00"
     }
   ]
 }
