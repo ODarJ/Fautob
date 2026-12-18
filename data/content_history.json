@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-17T07:01:25.930242+00:00",
+  "updated_at_utc": "2026-12-18T06:26:22.128568+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -3277,6 +3277,58 @@
       "output_file": "ObetyPl_20261217_065743_Serene_Desert_Dunes_At_Dusk.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-17T07:01:25.930219+00:00"
+    },
+    {
+      "content_id": "obetypl-20261218-c27ca26b",
+      "created_at_utc": "2026-12-18T06:21:59.207050+00:00",
+      "date": "2026-12-18",
+      "concept": "rolling green hills beneath dramatic clouds",
+      "title": "Rolling Green Hills Beneath Dramatic Clouds",
+      "main_theme": "peaceful, cinematic, reflective",
+      "scene_descriptions": [
+        "Immediate visual hook: soft light revealing rolling green hills beneath dramatic clouds",
+        "Wide establishing view of rolling green hills beneath dramatic clouds, natural movement",
+        "Closer atmospheric detail within rolling green hills beneath dramatic clouds",
+        "Gentle natural movement in rolling green hills beneath dramatic clouds",
+        "Different perspective of rolling green hills beneath dramatic clouds",
+        "Immersive texture and light of rolling green hills beneath dramatic clouds",
+        "Rich visual moment in rolling green hills beneath dramatic clouds",
+        "Central scenic highlight of rolling green hills beneath dramatic clouds",
+        "Shifted composition of rolling green hills beneath dramatic clouds",
+        "Calm immersive moment in rolling green hills beneath dramatic clouds",
+        "Quiet transition toward resolution of rolling green hills beneath dramatic clouds",
+        "Memorable closing image of rolling green hills beneath dramatic clouds"
+      ],
+      "search_terms": [
+        "rolling green hills beneath dramatic clouds",
+        "rolling green hills beneath dramatic clouds landscape wide",
+        "rolling green hills beneath dramatic clouds nature detail",
+        "rolling green hills beneath dramatic clouds cinematic motion",
+        "rolling green hills beneath dramatic clouds scenic view",
+        "rolling green hills beneath dramatic clouds soft light nature",
+        "rolling green hills beneath dramatic clouds beautiful landscape",
+        "rolling green hills beneath dramatic clouds dramatic nature",
+        "rolling green hills beneath dramatic clouds vertical nature",
+        "rolling green hills beneath dramatic clouds peaceful scenery",
+        "rolling green hills beneath dramatic clouds serene landscape",
+        "rolling green hills beneath dramatic clouds sunset nature calm"
+      ],
+      "music_source": "freesound",
+      "music_title": "Tranquil Nature Soundscape",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "A quiet journey through nature. Rolling Green Hills Beneath Dramatic Clouds. Take three minutes of stillness with ObetyPl.",
+      "hashtags": [
+        "#Nature",
+        "#Scenic",
+        "#Peaceful",
+        "#ObetyPl",
+        "#Mindfulness"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261218_062159_Rolling_Green_Hills_Beneath_Dramatic_Clouds.mp4",
+      "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
+      "recorded_at_utc": "2026-12-18T06:26:22.128545+00:00"
     }
   ]
 }
