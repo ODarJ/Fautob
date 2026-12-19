@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-18T06:26:22.128568+00:00",
+  "updated_at_utc": "2026-12-19T06:03:31.126992+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -3329,6 +3329,57 @@
       "output_file": "ObetyPl_20261218_062159_Rolling_Green_Hills_Beneath_Dramatic_Clouds.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-18T06:26:22.128545+00:00"
+    },
+    {
+      "content_id": "obetypl-9d07106a59e0",
+      "created_at_utc": "2026-12-19T05:59:01.775683+00:00",
+      "date": "2026-12-19",
+      "concept": "Tranquil alpine sunrise",
+      "title": "Aurora Peaks",
+      "main_theme": "Serene",
+      "scene_descriptions": [
+        "First light breaking over snow-capped peaks",
+        "Wide shot of ridges bathed in pink light",
+        "Close-up of icicles glinting",
+        "Light mist swirling among pine trunks",
+        "Sunrise reflecting on a frozen lake",
+        "Slow movement of melting snow into streams",
+        "Wildflowers sprouting on a slope",
+        "Central view of valley surrounded by peaks",
+        "Camera pans along a ridge line",
+        "Soft breeze across a snowy meadow",
+        "Golden hour light over the peaks",
+        "First stars appearing over the valley"
+      ],
+      "search_terms": [
+        "snowy alpine valley sunrise",
+        "snowy mountains wide angle sunrise",
+        "icicles close up snow",
+        "misty pine forest",
+        "frozen lake sunrise",
+        "snow melt stream",
+        "wildflower alpine valley",
+        "alpine valley view",
+        "ridge line alpine",
+        "snowy meadow breeze",
+        "sunset mountains",
+        "night sky mountains"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Witness the quiet awakening of a snowy alpine valley as dawn paints the peaks in hues of pink and gold, guiding your breath into stillness.",
+      "hashtags": [
+        "#ObetyPl",
+        "#Alpine",
+        "#Sunrise",
+        "#Mindfulness"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261219_055901_Aurora_Peaks.mp4",
+      "selection_reason": "Offers fresh snowy landscape not used recently",
+      "recorded_at_utc": "2026-12-19T06:03:31.126968+00:00"
     }
   ]
 }
