@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-19T06:03:31.126992+00:00",
+  "updated_at_utc": "2026-12-20T06:02:40.532798+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -3380,6 +3380,57 @@
       "output_file": "ObetyPl_20261219_055901_Aurora_Peaks.mp4",
       "selection_reason": "Offers fresh snowy landscape not used recently",
       "recorded_at_utc": "2026-12-19T06:03:31.126968+00:00"
+    },
+    {
+      "content_id": "obetypl-516968375069",
+      "created_at_utc": "2026-12-20T05:58:19.626549+00:00",
+      "date": "2026-12-20",
+      "concept": "Alpine sunrise over misty valley",
+      "title": "Alpine Dawn Glow",
+      "main_theme": "Hopeful",
+      "scene_descriptions": [
+        "Sunrise illuminating mountain ridges",
+        "Wide valley view with mist",
+        "Close‑up of dew on rocky outcrop",
+        "Low fog moving over valley floor",
+        "Gentle river cutting through valley",
+        "Footpath winding through pine forest",
+        "Sunlight streaming through pine trunks",
+        "Pan across central mountain peak",
+        "Top‑down shift over valley floor",
+        "Still water reflecting sunrise",
+        "Soft mist settling on peak tops",
+        "Wide sunrise over misted valley"
+      ],
+      "search_terms": [
+        "mountain sunrise ridges",
+        "valley panorama mist",
+        "dewy rocks close up",
+        "valley fog",
+        "mountain river short",
+        "pine forest path",
+        "pine forest sunrise",
+        "mountain peak close up",
+        "valley top view",
+        "still mountain water",
+        "mist mountain peaks",
+        "valley sunrise panorama"
+      ],
+      "music_source": "freesound",
+      "music_title": "Touchstone (main)",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Witness the gentle rise of dawn across a misty alpine valley, where light, water, and stone weave a hopeful tapestry of nature.",
+      "hashtags": [
+        "#ObetyPl",
+        "#AlpineSunrise",
+        "#MountainCalm",
+        "#MindfulVideo"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261220_055819_Alpine_Dawn_Glow.mp4",
+      "selection_reason": "Provides hopeful sunrise narrative with diverse mountain elements, distinct from recent content",
+      "recorded_at_utc": "2026-12-20T06:02:40.532772+00:00"
     }
   ]
 }
