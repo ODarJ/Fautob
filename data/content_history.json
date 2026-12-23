@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-22T07:31:22.147079+00:00",
+  "updated_at_utc": "2026-12-23T07:03:16.063389+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -3535,6 +3535,57 @@
       "output_file": "ObetyPl_20261222_072412_Quiet_Tropical_Beach_At_Golden_Hour.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-22T07:31:22.147055+00:00"
+    },
+    {
+      "content_id": "obetypl-eecd531608be",
+      "created_at_utc": "2026-12-23T06:57:49.311300+00:00",
+      "date": "2026-12-23",
+      "concept": "Serene alpine lake shrouded in mist",
+      "title": "Misty Mountain Lake",
+      "main_theme": "peaceful",
+      "scene_descriptions": [
+        "Mist swirling over the lake surface",
+        "Aerial view of the entire lake surrounded by mountains",
+        "Close‑up of gentle ripples on the lake",
+        "Pine trees partially hidden by mist",
+        "Slow drone sweep across lake and shoreline",
+        "Birds gliding over misty water",
+        "Sunrise light painting the clouds",
+        "Mirror image of sky in calm water",
+        "Footsteps on wet grass near lake shore",
+        "A moment of silence with mist swirling",
+        "Golden light over water surface",
+        "Panoramic sunrise over the lake"
+      ],
+      "search_terms": [
+        "misty alpine lake sunrise",
+        "alpine lake wide shot",
+        "lake ripples close up",
+        "misty pine forest",
+        "drone over alpine lake",
+        "birds flying over lake",
+        "sunrise over mountains",
+        "lake reflection sunrise",
+        "wet grass shoreline",
+        "mist over lake still",
+        "golden hour lake",
+        "sunrise panoramic lake"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "A gentle mist rises over a tranquil alpine lake as dawn breaks, inviting a moment of quiet reflection and calm.",
+      "hashtags": [
+        "#Nature",
+        "#Mindfulness",
+        "#Serenity",
+        "#ObetyPl"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261223_065749_Misty_Mountain_Lake.mp4",
+      "selection_reason": "Captures a serene alpine atmosphere suitable for mindfulness content.",
+      "recorded_at_utc": "2026-12-23T07:03:16.063343+00:00"
     }
   ]
 }
