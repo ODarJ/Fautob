@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-27T07:01:05.624878+00:00",
+  "updated_at_utc": "2026-12-28T07:57:00.582334+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -3794,6 +3794,58 @@
       "output_file": "ObetyPl_20261227_065543_Rolling_Green_Hills_Beneath_Dramatic_Clouds.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-27T07:01:05.624848+00:00"
+    },
+    {
+      "content_id": "obetypl-444a18b4d8d0",
+      "created_at_utc": "2026-12-28T07:51:42.599548+00:00",
+      "date": "2026-12-28",
+      "concept": "Misty River in Autumn Forest",
+      "title": "Autumn River Mist",
+      "main_theme": "Serene",
+      "scene_descriptions": [
+        "First 15 seconds of mist drifting over a gentle river",
+        "Panoramic shot of autumn forest with light filtering through trees",
+        "Close‑up of water ripple and mossy rocks",
+        "Light fog settling among trees",
+        "Aerial view of river winding through forest",
+        "Water flowing over a stone ledge",
+        "Sunlight piercing through canopy, creating speckles",
+        "Small waterfall cascading into pool",
+        "Close focus on water droplets",
+        "Slow pan across tranquil water surface",
+        "Soft sunrise illuminating mist",
+        "Wide shot of mist over river at dawn"
+      ],
+      "search_terms": [
+        "misty autumn river",
+        "autumn forest panorama",
+        "river moss closeup",
+        "fog in forest",
+        "bird eye forest river",
+        "water flowing stone",
+        "sunlight through trees",
+        "autumn waterfall",
+        "water droplets closeup",
+        "calm river slow pan",
+        "sunrise forest mist",
+        "misty river sunrise"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "A misted autumn river invites quiet reflection, with light dancing through trees and a gentle waterfall, culminating in sunrise glow.",
+      "hashtags": [
+        "#Nature",
+        "#Autumn",
+        "#River",
+        "#Calm",
+        "#ObetyPl"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20261228_075142_Autumn_River_Mist.mp4",
+      "selection_reason": "Unique misted forest river theme with emotional calmness",
+      "recorded_at_utc": "2026-12-28T07:57:00.582291+00:00"
     }
   ]
 }
