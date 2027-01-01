@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-31T07:51:42.529591+00:00",
+  "updated_at_utc": "2027-01-01T08:02:57.738869+00:00",
   "entries": [
     {
       "content_id": "obetypl-abc039fcbb54",
@@ -4002,6 +4002,57 @@
       "output_file": "ObetyPl_20261231_074715_Rolling_Green_Hills_Beneath_Dramatic_Clouds.mp4",
       "selection_reason": "Deterministic fallback plan (AI unavailable or invalid response)",
       "recorded_at_utc": "2026-12-31T07:51:42.529567+00:00"
+    },
+    {
+      "content_id": "obetypl-ad0d6bb6bf8e",
+      "created_at_utc": "2027-01-01T07:57:32.397388+00:00",
+      "date": "2027-01-01",
+      "concept": "Misty Valley Serenity",
+      "title": "Mist & Waterfall",
+      "main_theme": "Tranquil",
+      "scene_descriptions": [
+        "Mist swirling above a still lake, creating a luminous veil",
+        "Panoramic view of a mist-covered valley with towering trees",
+        "Close‑up of misty leaves and mossy bark",
+        "Light fog drifting through pine trunks",
+        "Side view of a slow river cutting through mist",
+        "Waterfall emerges from behind a curtain of mist",
+        "Close‑up of cascading water droplets",
+        "Wide shot of waterfall plunging into a crystal pool",
+        "Slow tilt up to reveal misty canopy above",
+        "Still pool reflecting misty sky",
+        "Soft focus on a single droplet hanging in air",
+        "Sunrise peeks through mist, bathing valley in golden light"
+      ],
+      "search_terms": [
+        "mist rising from lake",
+        "misty valley forest",
+        "misty forest close up",
+        "foggy pine forest",
+        "misty river view",
+        "mist waterfall",
+        "waterfall droplets",
+        "waterfall pool view",
+        "misty canopy overhead",
+        "misty sky reflection",
+        "water droplet close up",
+        "misty valley sunrise"
+      ],
+      "music_source": "freesound",
+      "music_title": "Adventure theme #9",
+      "music_license": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Begin with mist curling over a lake, journey through a misty valley, reveal a hidden waterfall, and end with sunrise light bathing the scene in golden calm. No people or cities, just pure nature.",
+      "hashtags": [
+        "#ObetyPl",
+        "#Nature",
+        "#Tranquility",
+        "#MistyValley"
+      ],
+      "status": "ready",
+      "quality_overall": "pass",
+      "output_file": "ObetyPl_20270101_075732_Mist_Waterfall.mp4",
+      "selection_reason": "Provides a full sensory journey from intimate mist to majestic waterfall, ideal for mindfulness and calm.",
+      "recorded_at_utc": "2027-01-01T08:02:57.738841+00:00"
     }
   ]
 }
